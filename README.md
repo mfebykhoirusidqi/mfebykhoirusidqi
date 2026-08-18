@@ -28,3 +28,32 @@ relevant for Indonesia's energy infrastructure independence.
 ---
 
 ## 🧠 Research Trajectory
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+![Feby's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mfebykhoirusidqi&show_icons=true&theme=dark)
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/m-feby-khoiru-sidqi)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/mfk_sidqi_dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mfebykhoirus@gmail.com)
+
+---
+
+*"From a village in Jambi with no physics lab, to building AI that understands 
+the laws of nature — because the limits of your tools should never limit 
+the reach of your mind."*
